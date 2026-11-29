@@ -1,15 +1,24 @@
-## Site Apple - Recriação de uma Landing Page PSD com precisão em HTML e CSS  --  (EM DESENVOLVIMENTO)
+# Landing page dos AirPods Pro
 
-Neste projeto, proponho recriar o site da Apple com base em uma Landing Page retirada da internet em formato PSD. Utilizarei o arquivo PSD como referência, garantindo que todas as medidas e elementos sejam reproduzidos com precisão em HTML e CSS.
+Recriação de uma landing page da Apple a partir de um arquivo PSD, reproduzindo medidas e elementos em HTML e CSS. Projeto para treinar fidelidade a um layout.
 
-Meu objetivo é criar uma versão fiel e responsiva do site, garantindo uma experiência de usuário consistente em diferentes dispositivos. Farei uso das melhores práticas de codificação, assegurando que o site seja rápido, acessível e visualmente atraente.
+**Teste online:** [devfernandes.com.br/projetos/siteApple/](https://devfernandes.com.br/projetos/siteApple/)
 
+![Tela do projeto](docs/tela.png)
 
-Ao final do projeto, você terá um site totalmente funcional e responsivo, baseado no design da Landing Page fornecida. Estarei comprometido em entregar um produto de alta qualidade que atenda às suas expectativas e reflita a essência da marca Apple.
+## Funcionalidades
 
+- Cabeçalho com menu, logos e botão de compra.
+- Seção principal com o produto e o título sobrepostos.
+- Seções "Magic like you've never heard" e "Comfort".
+- No computador segue as medidas do PSD (1080px); no celular o menu vira uma faixa que rola para o lado e as imagens se ajustam à tela.
 
-![Badge em Desenvolvimento](http://img.shields.io/static/v1?label=STATUS&message=EM%20DESENVOLVIMENTO&style=for-the-badge)
+## Tecnologias
 
-### Abaixo segue a imagem do PSD 
+HTML e CSS.
 
-![Apple Airpods - Landing Page](https://github.com/EdCarlos-Fernandes/siteApple/assets/92828340/e0bca601-62a5-41f0-a856-74d06b5c27fe)
+## Como rodar
+
+Não precisa instalar nada: baixe o repositório e abra o `index.html` no navegador.
+
+Faz parte do meu portfólio: [devfernandes.com.br](https://devfernandes.com.br/#projetos).
